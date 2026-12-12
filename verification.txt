@@ -1,0 +1,101 @@
+Command: python verify.py --jobs 2 --with-platform
+Run from files exported from the Git index, in a new Lean output directory.
+Mathlib and the SHA-256-checked platform object cache were preinstalled.
+Python 3.12.14, Windows x64. Wall times are specific to this run.
+
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+Verified SHA-256 of 803 platform objects (dep-lib-v1.1.0)
+Verified 10 pinned sources at 232c7273b0a737b0f353cc5e3df70687fed1cc41
+OK Conjectures.Goldbach.MajorArcAbelApproximation 13.7s
+OK Conjectures.Goldbach.GrhProgressionError 16.6s
+OK Conjectures.Goldbach.AlpogeWangRamanujanSumDivisorPhaseIdentity 14.0s
+OK Midpoint.Foundations 17.2s
+OK Conjectures.Goldbach.PrimeMidpointRamseyTriangles.Basic 18.5s
+OK Midpoint.Reflection 20.6s
+OK Conjectures.Goldbach.PrimeMidpointRamseyTriangles.Exponents 19.9s
+OK Conjectures.Goldbach.PrimeMidpointRamseyTriangles.MajorFourier 20.8s
+OK Conjectures.Goldbach.PrimeMidpointRamseyTriangles.PrimeFourierCore 18.2s
+OK Conjectures.Goldbach.PrimeMidpointRamseyTriangles.Ramanujan 16.8s
+OK Conjectures.Goldbach.Dirichlet1842PigeonholeDiophantineApproximation 10.3s
+OK Conjectures.Goldbach.PrimeMidpointRamseyTriangles.ModelFourier 13.9s
+OK Midpoint.Model 15.6s
+OK Midpoint.Windows 13.4s
+OK Midpoint.Fourier 21.7s
+OK Midpoint.Mass 20.3s
+OK Midpoint.Costs 21.3s
+OK Midpoint.Count 18.6s
+OK Midpoint.Intervals 19.2s
+OK Midpoint.Transfer 17.7s
+OK Midpoint 17.4s
+'SparseMid.psi_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.remove_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.good_eventually' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.matrix_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.unit_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.unit_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.add_ortho' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.rationals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.prefix_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.amp_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.abel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.W_nn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.at_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.poly_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.amp_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.W_cont' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.integr_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.amp_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.W_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.factor_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.rt4' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.lev_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.lim_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.params' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.eventual_well_level' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.resonance_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.small_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.model_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.end_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.split_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.dual_estimate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.mask_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.absorb' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.test_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.test_sup' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.block' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.square_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.small_prefix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.segment_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.center_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.double_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.interval_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.small_span' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.no_long_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.budget_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.pair_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiLiuCentralCorrelation.trace_principal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiLiuCentralCorrelation.twist_gap_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiLiuCentralCorrelation.gap_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiLiuCentralCorrelation.band_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LiLiuCentralCorrelation.central_target_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWindow.ordered_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWindow.pair_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWindow.central_of_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PrimeWindow.twist_of_enough' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS core: 60 axiom checks
+OK Statements 14.7s
+OK Main 14.0s
+OK SquareRoot 16.2s
+'LFunction_eq_zero_re' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.platform_grh' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.platform_square_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.platform_intervals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SparseMid.platform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS platform: 5 additional axiom checks
+PASS. Allowed axioms: propext, Classical.choice, Quot.sound

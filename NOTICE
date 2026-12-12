@@ -1,0 +1,35 @@
+PrimeMidpointBounds
+
+The upstream Goldbach formalization is maintained in
+https://github.com/CGandGameEngineLearner/goldbach-proofs
+
+The ten Lean sources under Conjectures/ are unchanged copies from lean/
+at 232c7273b0a737b0f353cc5e3df70687fed1cc41. Their Git blob IDs are listed
+in upstream.json. The upstream Apache License 2.0 is in Conjectures/LICENSE.
+
+Midpoint/Foundations.lean adapts the finite Parseval and block-covering
+arguments of Conjectures.Goldbach.BulkDensityOne at
+d58f6d5a062001ea8878cb5fe39f46394613d789, including Clrs17's contribution
+https://github.com/CGandGameEngineLearner/goldbach-proofs/pull/138 .
+It makes the needed estimates available independently of the larger proof.
+Midpoint/Model.lean adapts a rational approximation lemma from
+PrimeMidpointRamseyTriangles.PrimeFourier at 232c7273, making it available
+without the prime minor-arc dependencies. Midpoint/Fourier.lean adapts
+the unsmoothing argument of GrhProgressionError from the same revision
+to retain a single character sum. The upstream license applies to the
+incorporated material. The changes are identified in the source files.
+
+The optional application uses the platform's grh_show_term project at
+that same revision. The two unmodified entry sources, their notices,
+attribution and license are in platform/. See platform/NOTICE for the
+credits to Levent Alpöge and Anthropic, PBC. The GRH object cache is a
+separate download and is not redistributed here.
+
+The normalization of the Li–Liu central mass follows the problem statement
+L-goldbach-li-liu-miss-positive-rank and the notes at
+https://github.com/CanMeng-fu/Note-goldbach-li-liu-miss-positive-rank/tree/347289c2c7f5e1e3eacb314ce4efedd246020934 .
+This repository does not require a checkout of those notes.
+
+The work was developed with OpenAI Codex, including proof exploration,
+Lean code, checks and exposition. No official review or endorsement of
+this result is implied.

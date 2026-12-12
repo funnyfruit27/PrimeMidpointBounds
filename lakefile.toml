@@ -1,0 +1,17 @@
+name = "primeMidpointBounds"
+version = "1.0.0"
+defaultTargets = ["Midpoint"]
+moreLeanArgs = ["-DmaxHeartbeats=4000000", "--tstack=65536"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Midpoint"
+globs = ["Midpoint", "Midpoint.+"]
+
+[[lean_lib]]
+name = "Conjectures"
+globs = ["Conjectures.Goldbach.+"]
